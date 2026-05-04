@@ -1,0 +1,2 @@
+# The parquet dataset is downloaded automatically by the pipeline.
+# It is listed in .gitignore because it is ~500MB — too large for git.

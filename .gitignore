@@ -1,0 +1,24 @@
+# Environment — never commit secrets
+.env
+
+# Downloaded data files (too large for git)
+data/*.parquet
+data/*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.mypy_cache/
+.pytest_cache/
+
+# UV / virtual env
+.venv/
+*.egg-info/
+dist/
+
+# Logs (optional — you may want to commit sample logs)
+logs/*.log
+
+# macOS
+.DS_Store
